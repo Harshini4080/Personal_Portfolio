@@ -1,0 +1,215 @@
+[
+  {
+    "name": "Personal Portfolio",
+    "desc": "A responsive and interactive portfolio showcasing my skills,projects, and resume using HTML, CSS, and JavaScript.",
+    "image": "Project1",
+    "category": "android",
+    "links": {
+      "view": "https://aesthetic-meringue-42609d.netlify.app/",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Chat Application",
+    "desc": "A real-time messaging app built with the MERN stack enabling users to chat instantly with seamless UI and socket-based communication.",
+    "image": "Project2",
+    "category": "android",
+    "links": {
+      "view": "https://chat-application-eight-phi.vercel.app/",
+      "code": "https://github.com/Harshini4080/Chat-Application"
+    }
+  },
+  
+  {
+    "name": "Code Deck",
+    "desc": " A online code editor that supports multiple programming languages using the Judge0 API. It enables real-time code execution with a sleek React-based interface and responsive design.",
+    "image": "Project3",
+    "category": "android",
+    "links": {
+      "view": "https://code-deck-neon.vercel.app/",
+      "code": "https://github.com/Harshini4080/Code-Deck"
+    }
+  },
+  {
+    "name": "Finance Tracker",
+    "desc": "A personal finance tracker built using the MERN stack that helps users manage expenses, track income, and visualize financial data in real-time.",
+    "image": "Project4",
+    "category": "android",
+    "links": {
+      "view": "finance-tracker-llap.onrender.com/login",
+      "code": "https://github.com/Harshini4080/Finance-Tracker"
+    }
+  },
+  {
+    "name": "Codepen Clone",
+    "desc": " A web-based code editor that allows users to write, preview, and share HTML, CSS, and JavaScript code in real-time.",
+    "image": "Project5",
+    "category": "mern",
+    "links": {
+      "view": "https://codepen-clone-gamma.vercel.app/",
+      "code": "https://github.com/Harshini4080/Codepen_clone"
+    }
+  },
+  {
+    "name": "Covid Awareness Website",
+    "desc": "An informative website designed to spread awareness about COVID-19, including symptoms, prevention tips, and live updates via APIs.",
+    "image": "Project6",
+    "category": "mern",
+    "links": {
+      "view": "https://codepen-clone-gamma.vercel.app/",
+      "code": "https://github.com/Harshini4080/Codepen_clone"
+    }
+  },
+  {
+    "name": "Frontend Admin Dashboard",
+    "desc": "A responsive admin dashboard UI with modern charts, cards, and layout built using HTML, CSS, and JavaScript. ",
+    "image": "Project7",
+    "category": "mern",
+    "links": {
+      "view": "https://endearing-semifreddo-aea02e.netlify.app/",
+      "code": "https://github.com/Harshini4080/Responsive-Frontend-Dashboard"
+    }
+  },
+  {
+    "name": "Github Profile Finder",
+    "desc": "A web app that fetches and displays GitHub user details using the GitHub API by entering a username.",
+    "image": "Project8",
+    "category": "mern",
+    "links": {
+      "view": "https://fabulous-figolla-8cdc8a.netlify.app/",
+      "code": "https://github.com/Harshini4080/Github-Profile-Finder"
+    }
+  },
+  {
+    "name": "Bouncing Balls",
+    "desc": "A fun visual animation simulating multiple bouncing balls using HTML5 ,CSS and JavaScript.",
+    "image": "Project9",
+    "category": "lamp",
+    "links": {
+      "view": "https://harmonious-kashata-863997.netlify.app/",
+      "code": "https://github.com/Harshini4080/Bouncing-balls"
+    }
+  },
+  {
+    "name": "Login Form",
+    "desc": "A stylish login interface featuring glassmorphism design effects with clean UI and smooth transitions.",
+    "image": "jspro",
+    "category": "Project10",
+    "links": {
+      "view": "https://incandescent-gingersnap-0b6b7c.netlify.app/",
+      "code": "https://github.com/Harshini4080/Glassmorphism-Login-Form"
+    }
+  },
+  {
+    "name": "Browser Camera",
+    "desc": " A browser-based camera application that accesses the user's webcam using the MediaDevices API.",
+    "image": "Project11",
+    "category": "mern",
+    "links": {
+      "view": "https://glittery-bienenstitch-1f84f7.netlify.app/",
+      "code": "https://github.com/Harshini4080/Browser-Camera"
+    }
+  },
+  {
+    "name": "Animated Car",
+    "desc": "A creative CSS animation showcasing a moving car scene with  layered motion effects and keyframes.",
+    "image": "Project12",
+    "category": "mern",
+    "links": {
+      "view": "https://glittery-bienenstitch-1f84f7.netlify.app/",
+      "code": "https://github.com/Harshini4080/Browser-Camera"
+    }
+  },
+  {
+    "name": "Background Generator",
+    "desc": "A tool that lets users generate linear gradient backgrounds and copy the CSS code instantly.",
+    "image": "Project13",
+    "category": "mern",
+    "links": {
+      "view": "https://steady-bonbon-e41a54.netlify.app/",
+      "code": "https://github.com/Harshini4080/Basic-background-generator"
+    }
+  },
+  {
+    "name": "Battery Indicator",
+    "desc": "A real-time battery status monitor using the Battery Status API  to show charging level and status dynamically.",
+    "image": "Project14",
+    "category": "basicweb",
+    "links": {
+      "view": "https://dynamic-sherbet-63d688.netlify.app/",
+      "code": "https://github.com/Harshini4080/Battery-Indicator"
+    }
+  },
+  {
+    "name": "DOB Calculator",
+    "desc": "A date of birth calculator that computes your exact age in  years, months, and days from the entered birthdate.",
+    "image": "Project15",
+    "category": "basicweb",
+    "links": {
+      "view": "https://dynamic-sherbet-63d688.netlify.app/",
+      "code": "https://github.com/Harshini4080/Battery-Indicator"
+    }
+  },
+  {
+    "name": "BMI Calculator",
+    "desc": "A simple tool to calculate Body Mass Index (BMI) and categorize  health status based on height and weight inputs.",
+    "image": "wProject16",
+    "category": "android",
+    "links": {
+      "view": "https://jade-squirrel-8dee41.netlify.app/",
+      "code": "https://github.com/Harshini4080/BMI-Calculator"
+    }
+  },
+  {
+    "name": "Analog Digital Clock",
+    "desc": "A real-time clock displaying both analog and digital time using JavaScript and CSS animations.",
+    "image": "Project17",
+    "category": "lamp",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Harshini4080/Analog-Digital-Clock"
+    }
+  },
+  {
+    "name": "Drum Kit",
+    "desc": "An interactive virtual drum kit that plays different drum soundson key press or button click with visual feedback.",
+    "image": "Project18",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "https://github.com/Harshini4080/Drum-Kit"
+    }
+  },
+  {
+    "name": "Password Generator",
+    "desc": "A secure password generator that creates strong, customizable passwords with options for length, symbols, numbers, and cases.",
+    "image": "Project19",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  },
+  {
+    "name": "Simple Personal Portfolio",
+    "desc": "A clean and minimal portfolio website showcasing my introduction, skills, and projects using HTML, CSS, and JavaScript.",
+    "image": "Project20",
+    "category": "basicweb",
+    "links": {
+      "view": "https://boisterous-blini-2b2b74.netlify.app/",
+      "code": "https://github.com/Harshini4080/Portfolio"
+    }
+  },
+  {
+    "name": "Modern Portfolio",
+    "desc": "A responsive and interactive portfolio showcasing my skills,projects, and resume using HTML, CSS, and JavaScript.",
+    "image": "Project21",
+    "category": "basicweb",
+    "links": {
+      "view": "#",
+      "code": "#"
+    }
+  }
+  
+  
+]
